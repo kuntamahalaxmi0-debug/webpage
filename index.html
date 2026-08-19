@@ -1,0 +1,1215 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mahalaxmi Kunta | Personal Portfolio</title>
+
+    <style>
+
+        /* =========================
+           RESET & GENERAL STYLING
+        ========================= */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #faf8fc;
+            color: #29212f;
+            line-height: 1.6;
+        }
+
+        :root {
+            --violet: #6a1b9a;
+            --dark-violet: #3d1259;
+            --light-violet: #f1e7f7;
+            --orange: #f57c00;
+            --light-orange: #fff1e3;
+            --white: #ffffff;
+        }
+
+
+        /* =========================
+           NAVIGATION BAR
+        ========================= */
+
+        header {
+            background-color: white;
+            box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .navbar {
+            max-width: 1200px;
+            margin: auto;
+
+            padding: 15px 30px;
+
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .logo img {
+            width: 55px;
+            height: 55px;
+            object-fit: contain;
+        }
+
+        .logo h2 {
+            color: var(--violet);
+            font-size: 22px;
+        }
+
+        .logo span {
+            color: var(--orange);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 28px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--orange);
+        }
+
+
+        /* =========================
+           HOME / HERO SECTION
+        ========================= */
+
+        #home {
+            min-height: 90vh;
+
+            display: flex;
+            align-items: center;
+
+            padding: 70px 8%;
+
+            background:
+                radial-gradient(
+                    circle at top right,
+                    #f1e7f7,
+                    transparent 40%
+                );
+        }
+
+        .hero {
+            max-width: 1200px;
+            width: 100%;
+            margin: auto;
+
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+
+            gap: 60px;
+        }
+
+        .hero-content {
+            flex: 1;
+        }
+
+        .small-text {
+            color: var(--orange);
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .hero h1 {
+            font-size: 55px;
+            line-height: 1.15;
+            color: var(--dark-violet);
+        }
+
+        .hero h1 span {
+            color: var(--violet);
+        }
+
+        .hero h3 {
+            font-size: 24px;
+            color: #555;
+            margin: 15px 0;
+        }
+
+        .hero p {
+            max-width: 600px;
+            color: #666;
+            font-size: 17px;
+            margin-bottom: 25px;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-block;
+
+            padding: 12px 25px;
+
+            border-radius: 7px;
+
+            text-decoration: none;
+
+            font-weight: bold;
+
+            transition: 0.3s;
+        }
+
+        .primary-btn {
+            background-color: var(--violet);
+            color: white;
+        }
+
+        .primary-btn:hover {
+            background-color: var(--orange);
+            transform: translateY(-3px);
+        }
+
+        .secondary-btn {
+            border: 2px solid var(--violet);
+            color: var(--violet);
+        }
+
+        .secondary-btn:hover {
+            background-color: var(--violet);
+            color: white;
+        }
+
+
+        /* =========================
+           COLLEGE PHOTO
+        ========================= */
+
+        .hero-image {
+            flex: 1;
+            text-align: center;
+        }
+
+        .image-container {
+            position: relative;
+            display: inline-block;
+        }
+
+        .hero-image img {
+            width: 430px;
+            height: 320px;
+
+            object-fit: cover;
+
+            border-radius: 20px;
+
+            border: 6px solid white;
+
+            box-shadow:
+                0 15px 40px rgba(106, 27, 154, 0.25);
+        }
+
+        .image-decoration {
+            position: absolute;
+
+            width: 100px;
+            height: 100px;
+
+            background-color: var(--orange);
+
+            border-radius: 50%;
+
+            right: -25px;
+            bottom: -25px;
+
+            z-index: -1;
+        }
+
+
+        /* =========================
+           COMMON SECTION STYLING
+        ========================= */
+
+        section {
+            padding: 80px 8%;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 45px;
+        }
+
+        .section-title h2 {
+            font-size: 36px;
+            color: var(--dark-violet);
+        }
+
+        .section-title p {
+            color: #777;
+            margin-top: 5px;
+        }
+
+        .underline {
+            width: 65px;
+            height: 4px;
+
+            background-color: var(--orange);
+
+            margin: 10px auto;
+
+            border-radius: 10px;
+        }
+
+
+        /* =========================
+           ABOUT SECTION
+        ========================= */
+
+        #about {
+            background-color: white;
+        }
+
+        .about-container {
+            max-width: 1000px;
+            margin: auto;
+
+            display: flex;
+            gap: 40px;
+            align-items: center;
+        }
+
+        .about-box {
+            flex: 1;
+            text-align: center;
+        }
+
+        .about-box h3 {
+            color: var(--violet);
+            font-size: 25px;
+            margin-bottom: 15px;
+        }
+
+        .about-box p {
+            color: #666;
+            margin-bottom: 15px;
+        }
+
+        .highlight {
+            color: var(--orange);
+            font-weight: bold;
+        }
+
+
+        /* =========================
+           EDUCATION SECTION
+        ========================= */
+
+        .education-card {
+            max-width: 850px;
+            margin: auto;
+
+            background-color: white;
+
+            padding: 30px;
+
+            border-left: 5px solid var(--orange);
+
+            border-radius: 10px;
+
+            box-shadow:
+                0 5px 20px rgba(0, 0, 0, 0.08);
+        }
+
+        .education-card h3 {
+            color: var(--violet);
+            font-size: 23px;
+        }
+
+        .education-card h4 {
+            color: var(--orange);
+            margin: 5px 0;
+        }
+
+        .education-card p {
+            color: #666;
+        }
+
+
+        /* =========================
+           SKILLS SECTION
+        ========================= */
+
+        #skills {
+            background-color: var(--light-violet);
+        }
+
+        .skills-container {
+            max-width: 1000px;
+            margin: auto;
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(auto-fit, minmax(200px, 1fr));
+
+            gap: 20px;
+        }
+
+        .skill {
+            background-color: white;
+
+            padding: 25px;
+
+            text-align: center;
+
+            border-radius: 12px;
+
+            box-shadow:
+                0 5px 15px rgba(0, 0, 0, 0.08);
+
+            transition: 0.3s;
+        }
+
+        .skill:hover {
+            transform: translateY(-7px);
+
+            border-bottom: 4px solid var(--orange);
+        }
+
+        .skill h3 {
+            color: var(--violet);
+            margin-bottom: 8px;
+        }
+
+        .skill p {
+            color: #777;
+        }
+
+
+        /* =========================
+           PROJECTS SECTION
+        ========================= */
+
+        .projects {
+            max-width: 1100px;
+            margin: auto;
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(auto-fit, minmax(280px, 1fr));
+
+            gap: 25px;
+        }
+
+        .project-card {
+            background-color: white;
+
+            padding: 30px;
+
+            border-radius: 12px;
+
+            box-shadow:
+                0 5px 20px rgba(0, 0, 0, 0.08);
+
+            transition: 0.3s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-8px);
+        }
+
+        .project-number {
+            color: var(--orange);
+
+            font-size: 28px;
+
+            font-weight: bold;
+        }
+
+        .project-card h3 {
+            color: var(--violet);
+
+            margin: 10px 0;
+        }
+
+        .project-card p {
+            color: #666;
+        }
+
+
+        /* =========================
+           CONTACT SECTION
+        ========================= */
+
+        #contact {
+            background-color: var(--dark-violet);
+            color: white;
+        }
+
+        #contact .section-title h2 {
+            color: white;
+        }
+
+        #contact .section-title p {
+            color: #ddd;
+        }
+
+        .contact-container {
+            max-width: 850px;
+            margin: auto;
+
+            text-align: center;
+        }
+
+        .contact-message {
+            max-width: 650px;
+
+            margin: 0 auto 35px;
+
+            color: #eee;
+
+            font-size: 17px;
+        }
+
+        .contact-info {
+            display: flex;
+
+            justify-content: center;
+
+            flex-wrap: wrap;
+
+            gap: 20px;
+        }
+
+        .contact-item {
+            min-width: 220px;
+
+            background-color:
+                rgba(255, 255, 255, 0.10);
+
+            padding: 22px 30px;
+
+            border-radius: 10px;
+
+            border: 1px solid
+                rgba(255, 255, 255, 0.15);
+
+            transition: 0.3s;
+        }
+
+        .contact-item:hover {
+            transform: translateY(-5px);
+
+            border-color: var(--orange);
+        }
+
+        .contact-item h3 {
+            color: var(--orange);
+
+            margin-bottom: 6px;
+        }
+
+        .contact-item p {
+            color: white;
+        }
+
+
+        /* =========================
+           FOOTER
+        ========================= */
+
+        footer {
+            background-color: #250d35;
+
+            color: white;
+
+            text-align: center;
+
+            padding: 30px 20px;
+        }
+
+        footer .assignment {
+            color: white;
+
+            font-size: 16px;
+
+            font-weight: bold;
+
+            margin-bottom: 8px;
+        }
+
+        footer .name {
+            color: var(--orange);
+
+            font-size: 18px;
+
+            font-weight: bold;
+
+            margin-bottom: 4px;
+        }
+
+        footer .department {
+            color: #ddd;
+
+            font-size: 15px;
+
+            margin-bottom: 4px;
+        }
+
+        footer .roll-number {
+            color: #bbb;
+
+            font-size: 14px;
+        }
+
+
+        /* =========================
+           RESPONSIVE DESIGN
+        ========================= */
+
+        @media (max-width: 800px) {
+
+            .navbar {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .nav-links {
+                gap: 15px;
+
+                flex-wrap: wrap;
+
+                justify-content: center;
+            }
+
+            #home {
+                padding: 50px 6%;
+            }
+
+            .hero {
+                flex-direction: column-reverse;
+
+                text-align: center;
+            }
+
+            .hero h1 {
+                font-size: 40px;
+            }
+
+            .hero p {
+                margin-left: auto;
+                margin-right: auto;
+            }
+
+            .buttons {
+                justify-content: center;
+            }
+
+            .hero-image img {
+                width: 100%;
+                max-width: 400px;
+                height: 280px;
+            }
+
+            .about-container {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            section {
+                padding: 60px 6%;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- =========================================
+         NAVIGATION BAR
+    ========================================== -->
+
+    <header>
+
+        <nav class="navbar">
+
+            <div class="logo">
+
+                <!-- Put your college logo in the same folder
+                     and name it college-logo.png -->
+
+                <img src="college-logo.png"
+                     alt="College Logo">
+
+                <h2>
+                    Mahalaxmi<span>.</span>
+                </h2>
+
+            </div>
+
+
+            <ul class="nav-links">
+
+                <li>
+                    <a href="#home">Home</a>
+                </li>
+
+                <li>
+                    <a href="#about">About</a>
+                </li>
+
+                <li>
+                    <a href="#education">Education</a>
+                </li>
+
+                <li>
+                    <a href="#skills">Skills</a>
+                </li>
+
+                <li>
+                    <a href="#projects">Projects</a>
+                </li>
+
+                <li>
+                    <a href="#contact">Contact</a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+
+    <!-- =========================================
+         HOME
+    ========================================== -->
+
+    <section id="home">
+
+        <div class="hero">
+
+
+            <div class="hero-content">
+
+                <div class="small-text">
+                    Hello, I'm
+                </div>
+
+
+                <h1>
+                    Mahalaxmi <span>Kunta</span>
+                </h1>
+
+
+                <h3>
+                    Computer Science & Engineering Student
+                </h3>
+
+
+                <p>
+                    I am a passionate student interested in
+                    technology, programming and web development.
+                    I enjoy learning new skills, solving problems
+                    and creating meaningful projects.
+                </p>
+
+
+                <div class="buttons">
+
+                    <a href="#about"
+                       class="btn primary-btn">
+                        About Me
+                    </a>
+
+                    <a href="#contact"
+                       class="btn secondary-btn">
+                        Let's Connect
+                    </a>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="hero-image">
+
+                <div class="image-container">
+
+                    <!-- Put your college photo in the same folder
+                         and name it college-photo.jpg -->
+
+                    <img src="college-photo.jpg"
+                         alt="College Photo">
+
+                    <div class="image-decoration"></div>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================================
+         ABOUT ME
+    ========================================== -->
+
+    <section id="about">
+
+        <div class="section-title">
+
+            <h2>
+                About Me
+            </h2>
+
+            <div class="underline"></div>
+
+            <p>
+                Get to know me
+            </p>
+
+        </div>
+
+
+        <div class="about-container">
+
+            <div class="about-box">
+
+                <h3>
+                    Who Am I?
+                </h3>
+
+
+                <p>
+                    Hello! My name is
+                    <span class="highlight">
+                        Mahalaxmi Kunta
+                    </span>.
+                    I am a Computer Science and Engineering
+                    student who is passionate about technology
+                    and learning.
+                </p>
+
+
+                <p>
+                    I am developing my knowledge in programming,
+                    web development and modern technologies.
+                    I enjoy turning ideas into simple and
+                    useful digital projects.
+                </p>
+
+
+                <p>
+                    My goal is to continuously improve my
+                    technical and problem-solving skills and
+                    grow as a technology professional.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================================
+         EDUCATION
+    ========================================== -->
+
+    <section id="education">
+
+        <div class="section-title">
+
+            <h2>
+                Education
+            </h2>
+
+            <div class="underline"></div>
+
+            <p>
+                My academic journey
+            </p>
+
+        </div>
+
+
+        <div class="education-card">
+
+            <h3>
+                Bachelor of Technology
+            </h3>
+
+            <h4>
+                Computer Science & Engineering - AI & ML
+            </h4>
+
+            <p>
+                Currently pursuing B.Tech in Computer Science
+                and Engineering with a focus on Artificial
+                Intelligence and Machine Learning.
+            </p>
+
+            <p>
+                I am interested in web development,
+                programming, artificial intelligence and
+                emerging technologies.
+            </p>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================================
+         SKILLS
+    ========================================== -->
+
+    <section id="skills">
+
+        <div class="section-title">
+
+            <h2>
+                My Skills
+            </h2>
+
+            <div class="underline"></div>
+
+            <p>
+                Technologies and skills I am learning
+            </p>
+
+        </div>
+
+
+        <div class="skills-container">
+
+
+            <div class="skill">
+
+                <h3>
+                    HTML
+                </h3>
+
+                <p>
+                    Creating structured and semantic
+                    web pages.
+                </p>
+
+            </div>
+
+
+            <div class="skill">
+
+                <h3>
+                    CSS
+                </h3>
+
+                <p>
+                    Designing attractive and responsive
+                    websites.
+                </p>
+
+            </div>
+
+
+            <div class="skill">
+
+                <h3>
+                    JavaScript
+                </h3>
+
+                <p>
+                    Creating interactive web experiences.
+                </p>
+
+            </div>
+
+
+            <div class="skill">
+
+                <h3>
+                    Python
+                </h3>
+
+                <p>
+                    Programming and logical problem solving.
+                </p>
+
+            </div>
+
+
+            <div class="skill">
+
+                <h3>
+                    AI & ML
+                </h3>
+
+                <p>
+                    Exploring artificial intelligence and
+                    machine learning concepts.
+                </p>
+
+            </div>
+
+
+            <div class="skill">
+
+                <h3>
+                    Problem Solving
+                </h3>
+
+                <p>
+                    Developing logical and analytical
+                    thinking skills.
+                </p>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================================
+         PROJECTS
+    ========================================== -->
+
+    <section id="projects">
+
+        <div class="section-title">
+
+            <h2>
+                My Projects
+            </h2>
+
+            <div class="underline"></div>
+
+            <p>
+                Things I have worked on
+            </p>
+
+        </div>
+
+
+        <div class="projects">
+
+
+            <div class="project-card">
+
+                <div class="project-number">
+                    01
+                </div>
+
+                <h3>
+                    Personal Portfolio
+                </h3>
+
+                <p>
+                    A responsive personal portfolio website
+                    created using HTML and CSS to showcase
+                    my education, skills and projects.
+                </p>
+
+            </div>
+
+
+            <div class="project-card">
+
+                <div class="project-number">
+                    02
+                </div>
+
+                <h3>
+                    College Webpage
+                </h3>
+
+                <p>
+                    A college-themed webpage designed using
+                    HTML and CSS as part of my web development
+                    learning.
+                </p>
+
+            </div>
+
+
+            <div class="project-card">
+
+                <div class="project-number">
+                    03
+                </div>
+
+                <h3>
+                    Future Project
+                </h3>
+
+                <p>
+                    A space for showcasing future projects
+                    developed while learning programming,
+                    artificial intelligence and web
+                    technologies.
+                </p>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================================
+         CONTACT
+    ========================================== -->
+
+    <section id="contact">
+
+        <div class="section-title">
+
+            <h2>
+                Let's Connect
+            </h2>
+
+            <div class="underline"></div>
+
+            <p>
+                Thank you for visiting my portfolio
+            </p>
+
+        </div>
+
+
+        <div class="contact-container">
+
+            <p class="contact-message">
+
+                I am always excited to learn new technologies,
+                explore creative ideas and take on new
+                challenges. I look forward to growing my
+                skills and creating meaningful projects
+                in the field of technology.
+
+            </p>
+
+
+            <div class="contact-info">
+
+
+                <div class="contact-item">
+
+                    <h3>
+                        Name
+                    </h3>
+
+                    <p>
+                        Mahalaxmi Kunta
+                    </p>
+
+                </div>
+
+
+                <div class="contact-item">
+
+                    <h3>
+                        Department
+                    </h3>
+
+                    <p>
+                        CSE-AIML
+                    </p>
+
+                </div>
+
+
+                <div class="contact-item">
+
+                    <h3>
+                        Interests
+                    </h3>
+
+                    <p>
+                        Web Development & Technology
+                    </p>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =========================================
+         FOOTER
+    ========================================== -->
+
+    <footer>
+
+        <div class="assignment">
+            Web Development Programming Assignment
+        </div>
+
+        <div class="name">
+            Prepared by : Mahalaxmi Kunta
+        </div>
+
+        <div class="department">
+            CSE-AIML
+        </div>
+
+        <div class="roll-number">
+            228224748057
+        </div>
+
+    </footer>
+
+
+</body>
+
+</html>
